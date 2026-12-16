@@ -8,6 +8,27 @@ A dark autoclicker and macro recorder for Linux Mint, Ubuntu and Debian on X11. 
 2. Double-click it and press Install.
 3. Open MZ Clicker from your app menu.
 
+## From source
+
+Prefer to read it first? `mz_clicker.py` is the whole app.
+
+```bash
+sudo apt install python3-tk python3-xlib
+python3 mz_clicker.py
+```
+
+For a menu shortcut, save this as `~/.local/share/applications/mz-clicker.desktop` and change the path to wherever you keep the script:
+
+```ini
+[Desktop Entry]
+Type=Application
+Name=MZ Clicker
+Exec=python3 /full/path/to/mz_clicker.py
+Icon=input-mouse
+Terminal=false
+Categories=Utility;
+```
+
 ## Features
 
 - Click a saved spot or wherever the mouse is
